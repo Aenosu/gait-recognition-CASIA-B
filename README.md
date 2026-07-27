@@ -23,3 +23,5 @@ The voxel grid has shape (2, num_bins, H, W) where channel 0 stores positive eve
 The gallery file real_gallery.npz is built once per deployment and then used for matching new tracks in main1.py.
 
 All model paths (e.g., gait_model_best_v2.pth) are hardcoded; you may need to adjust them according to your trained weights.
+
+If you need to further train the model, and it is trained only 10% of the entire Casia-B, you need to download the dataset from open sources, and correct the test list and training
