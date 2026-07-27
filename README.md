@@ -16,8 +16,6 @@ main1.py	The main inference pipeline for real‑time recognition. It integrates 
 
 profile_cpu.py	Benchmarks the three main performance bottlenecks on CPU: YOLOv8 detection (at different resolutions), voxel construction time, and model inference. Also estimates RAM usage for the gallery and track buffers. Useful for planning deployment on edge devices.
 
-requirements.txt	Lists all Python dependencies with version numbers (OpenCV, PyTorch, Ultralytics, scikit‑learn, BoxMot, etc.). Run pip install -r requirements.txt to set up the environment.
-
 Event generation is implemented in several files (event_generator.py, fine_tune.py, main1.py, etc.) – the core logic is similar: convert frames to binary masks, compute differences to simulate events, then accumulate events into a voxel grid.
 
 The voxel grid has shape (2, num_bins, H, W) where channel 0 stores positive events and channel 1 negative events.
